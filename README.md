@@ -12,17 +12,17 @@ I am a tech-passionate developer focused on creating efficient solutions and exp
 
 ## About me
 
-* Graduated from Colégio Marista Champagnat.
-* Undergraduate student at the University of Brasília (UnB), deepening my knowledge in computer science, algebra, and economics.
-* I have a strong interest in Web Development, Object-Oriented Programming (OOP), and software architecture.
+- Graduated from Colégio Marista Champagnat.
+- Undergraduate student at the University of Brasília (UnB), deepening my knowledge in computer science, algebra, and economics.
+- I have a strong interest in Web Development, Object-Oriented Programming (OOP), and software architecture.
 
 ---
 
 ## Technologies and Tools
 
-* Languages: C | Python | JavaScript | HTML | CSS
-* Development: Web Development | OOP (Object-Oriented Programming)
-* Tools & Environment: Git | GitHub
+- Languages: C | Python | JavaScript | HTML | CSS
+- Development: Web Development | OOP (Object-Oriented Programming)
+- Tools & Environment: Git | GitHub
 
 ---
 
@@ -40,19 +40,20 @@ I am a tech-passionate developer focused on creating efficient solutions and exp
       </a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/heitormontt/Semana-05-Makers-Docker">Containerization and CI/CD</a></h3>
-      <p>Django and Next.js application taken from development to production in containers.</p>
-      <p>Multi-stage images with non-root users, reverse proxy with HTTPS, and a pipeline with independent lint, build, and test tracks, publishing to the GitHub Container Registry.</p>
+      <h3><a href="https://github.com/AI-Lab-G5/CarbonTrace">CarbonTrace</a></h3>
+      <p>Carbon footprint tracking and environmental impact analysis solution developed at the UnB AI Lab.</p>
+      <p>Built to monitor, process, and visualize emission metrics with automated data pipelines and intelligent analytical models.</p>
       <br />
-      <a href="https://github.com/heitormontt/Semana-05-Makers-Docker">
-        <img src="https://skillicons.dev/icons?i=docker,nginx,githubactions,django,nextjs" alt="Containerization and CI/CD Technologies" />
+      <a href="https://github.com/AI-Lab-G5/CarbonTrace">
+        <img src="https://skillicons.dev/icons?i=python,fastapi,docker,git" alt="CarbonTrace Technologies" />
       </a>
     </td>
   </tr>
 </table>
+
 ---
 
 ## How to reach me
 
-* E-mail: [heitormont.unb@gmail.com](mailto:heitormont.unb@gmail.com)
-* LinkedIn: [Connect with me on LinkedIn](https://www.linkedin.com/in/heitor-monteiro-60b386380/)
+- E-mail: [heitormont.unb@gmail.com](mailto:heitormont.unb@gmail.com)
+- LinkedIn: [Connect with me on LinkedIn](https://www.linkedin.com/in/heitor-monteiro-60b386380/)
